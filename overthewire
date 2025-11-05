@@ -1,0 +1,17 @@
+connect to bandit from windows
+bandit1 ->  ZjLjTmM6FvvyRnrb2rfNWOZOTa6ip5If
+bandit2->  263JGJPfgU6LtdEvgfWU1XP5yac29mFx
+bandit3 -> MNk8KNH3Usiio41PRUEoDFPqfxLPlSmx
+bandit4 -> 2WmrDFRmJIq3IPxneAaMGhap0pFhF3NJ
+bandit5 -> 4oQYVPkxZOOEOO5pTW81FB8j8lxXGUQw
+bandit6 -> HWasnPhtq9AVKe0dmk45nxy20cvUa6EG
+bandit7 -> morbNTDkSW6jIlUc0ymOdMaLnOlFVAaj  // fing 2>/dev/null - все сообщения об ошибках перенаправляются в null
+bandit8 -> dfwvzFQi4mU0wfNbFOe9RoWskMLg7eEc
+bandit9 -> 4CKMh1JI91bUIZZPXDqGanal4xvAg0JM
+bandit10 -> FGUW5ilLVJrxX9kMYMmlN4MgbpfMiqey
+bandit11 -> dtR173fZKb0RRsDFSGsg2RWnpNVj3qRr
+bandit12 -> 7x16WNeHIi5YkIhWsfFIqoognUTyj9Q4 //tr 'A-Za-z' 'N-ZA-Mn-za-m' < data.txt
+bandit13-> FO5dwFsc0cbaIiH0h8J2eUks2vdTDwAn
+bandit14-> scp -P 2220 bandit13@bandit.labs.overthewire.org:sshkey.private . // ssh -i sshkey.private bandit14@bandit.labs.overthewire.org -p 2220
+bandit15 -> 8xCjnmgoKbGLhHFAZlGE5Tmu4M2tKJQo
+bandit16-> kSkvUpMQ7lBYyCM4GBPvCvT1BfWRy0Dx
